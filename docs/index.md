@@ -40,7 +40,7 @@ features:
 
 - **Framework** 奠定基础——[本体优先架构](/architecture/ontology-first)：语义建模统一设计时与运行时；
 - **Methods** 持续生长——[AI Execution Boundaries](/en/methods/ai-execution-boundaries)（English）：AI 在什么条件下可以改变现实世界；
-- **Insights** 展开论证——[When AI Can Act](/insights/when-ai-can-act)（English）：Action 必须成为 first-class governance object；索引在 [Insights](/insights/)；
+- **Insights** 展开论证——[When AI Can Act](/insights/when-ai-can-act)（English）：Action 必须成为 first-class governance object；[Beyond Allow and Deny](/insights/beyond-allow-and-deny)（English）：Policy Evaluation 不是二值函数；索引在 [Insights](/insights/)；
 - **Models** 沉淀资产——[Ontology Templates](/models/ontology-templates)：可复用的行业语义模型。
 
 > **「我的语言的界限，意味着我的世界的界限。」** —— 维特根斯坦

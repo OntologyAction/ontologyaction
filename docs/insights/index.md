@@ -8,6 +8,19 @@ description: OntologyAction Insights——方法论文章、实践观察与 AI �
 
 ## 2026
 
+### Beyond Allow and Deny: The Case for PROOF, VIOLATION, and UNDEFINED
+
+*When Policy Cannot Decide*
+
+Policy Evaluation 只有 Allow / Deny 两个出口时，「裁定不了」会被伪装成已经裁定。这篇文章钉死求值必须能返回 **PROOF**、**VIOLATION** 和显式的 **UNDEFINED**。
+
+- **[Read on Medium →](https://medium.com/@zhengys/beyond-allow-and-deny-the-case-for-proof-violation-and-undefined-6e6885f86138)**（2026-09-11 发布）
+- 本站阅读：[English](/insights/beyond-allow-and-deny)
+
+*Part of the OntologyAction methodology.*
+
+---
+
 ### When AI Can Act: Why Actions Must Become First-Class Governance Objects
 
 *From Asking Data to Changing State*

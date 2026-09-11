@@ -188,6 +188,7 @@ export default withMermaid(
             collapsed: false,
             items: [
               { text: '全部文章', link: '/insights/' },
+              { text: 'Beyond Allow and Deny', link: '/insights/beyond-allow-and-deny' },
               { text: 'When AI Can Act', link: '/insights/when-ai-can-act' }
             ]
           },
