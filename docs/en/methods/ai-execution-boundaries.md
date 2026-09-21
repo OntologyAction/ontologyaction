@@ -110,6 +110,7 @@ This does not reinvent permission systems or policy engines. It addresses the qu
 - **[Article #1 on Medium →](https://medium.com/@zhengys/ai-execution-boundaries-a-governance-methodology-for-the-age-of-agentic-ai-4150e2188ecb)** *AI Execution Boundaries: A Governance Methodology for the Age of Agentic AI* (*From AI Responses to Governed Actions*)
 - **[Article #2 →](/insights/when-ai-can-act)** *When AI Can Act: Why Actions Must Become First-Class Governance Objects* (*From Asking Data to Changing State*)
 - **[Article #3 →](/insights/beyond-allow-and-deny)** *Beyond Allow and Deny: The Case for PROOF, VIOLATION, and UNDEFINED* (*When Policy Cannot Decide*)
+- **[Article #4 →](/insights/from-policy-to-enforcement)** *From Policy to Enforcement: PDP, Decision, and PEP in AI Execution* (*Decision Is Not Execution*)
 - Framework: [Ontology-First Architecture](/architecture/ontology-first) (currently in Chinese)
 
 *This methodology is being developed as part of an ongoing effort to define practical governance patterns for agentic AI systems.*

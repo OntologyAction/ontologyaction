@@ -84,6 +84,7 @@ Action（+ Evidence / 可裁定率度量）
 
 - **[When AI Can Act](/insights/when-ai-can-act)** *Why Actions Must Become First-Class Governance Objects*（English · 本站）
 - **[Beyond Allow and Deny](/insights/beyond-allow-and-deny)** *The Case for PROOF, VIOLATION, and UNDEFINED*（English · 本站）
+- **[From Policy to Enforcement](/insights/from-policy-to-enforcement)** *PDP, Decision, and PEP in AI Execution*（English · 本站）
 - 上一篇索引：[Insights](/insights/)
 - Framework：[本体优先架构](/architecture/ontology-first)
 

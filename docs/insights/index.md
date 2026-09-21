@@ -8,6 +8,19 @@ description: OntologyAction Insights——方法论文章、实践观察与 AI �
 
 ## 2026
 
+### From Policy to Enforcement: PDP, Decision, and PEP in AI Execution
+
+*Decision Is Not Execution*
+
+有 Policy、有三态，还不等于运行时边界已落地。这篇文章钉死 **PDP**、**Decision**、**PEP**、**Executor** 必须能拆开：模型提议，PDP 裁定，PEP 强制，Executor 才写。
+
+- **[Read on Medium →](https://medium.com/@zhengys/from-policy-to-enforcement-pdp-decision-and-pep-in-ai-execution-daff12707c76)**（2026-09-21 发布）
+- 本站阅读：[English](/insights/from-policy-to-enforcement)
+
+*Part of the OntologyAction methodology.*
+
+---
+
 ### Beyond Allow and Deny: The Case for PROOF, VIOLATION, and UNDEFINED
 
 *When Policy Cannot Decide*
